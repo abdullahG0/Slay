@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary-blue: #1279ff;
+  --dark-gray-bg: #1e1e1ecc;
+
+  /* Video Collection Component Colors */
+  --video-collection-bg: #f0f5f7;
+  --video-collection-border: #4596ff1a;
+  --video-collection-shadow: #4596ff4d;
+  --video-collection-main-bg: #1279ff;
+  --video-collection-sub-shadow: #1e1e1e33;
+  --video-collection-pink: #e6486b;
+  --video-collection-text-primary: #ffffff;
+  --video-collection-text-secondary: #1e1e1e99;
+
+  /* Audio Collection Component Colors */
+  --audio-collection-main-bg: #5e63ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Urbanist", sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Urbanist", sans-serif;
+}
